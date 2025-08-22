@@ -1,0 +1,14 @@
+[[targets.hosts]]
+ip = "8.8.8.8"
+hostname = "dns.google"
+tags = ["dns", "google"]
+
+[[targets.hosts]]
+ip = "1.1.1.1"
+hostname = "one.one.one.one"
+tags = ["dns", "cloudflare"]
+
+[monitoring]
+interval_seconds = 30
+retention_hours = 168  # 7 days default
+traces_dir = "traces"

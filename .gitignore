@@ -1,0 +1,10 @@
+/target
+.claude
+CLAUDE.md
+.crush
+CRUSH.md
+*.duckdb
+daemon.log
+*.duckdb.wal
+logs
+traces
